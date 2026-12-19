@@ -1,0 +1,7 @@
+/target
+/icontool/target
+
+# Portable data written next to the exe at runtime
+sendME_messages.json
+sendME_settings.json
+sendME.log
